@@ -63,3 +63,22 @@ Step 1: Prepare  a list of design functions
 ***Problem definition version 1.3***:- Design a semi-automatic tape dispenser machine ,which is able to accurate tape dispenser process,it should be portable and user friendly.Machine should dispense 5 cm tape everytime. Size of the tape to be  used is 5 cm radius.Thickness of the tape should be 2 cm.Machine should be modled within Rs.1500 .Machine should dispense the tape according to users requirement.It should pull the tape forward.It is used in marketing .It should detect and tell 
 when the tape is going to end.
 
+# 2.Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+|Sl.no|Functions|
+|-----|-------|
+|1.|Dispense the tape|
+|2.|Accept the tape|
+|3.|Hold the tape|
+|4.|Sense the hand|
+|5.|Measure tape length|
+|6.|Cut the tape|
+|7.|Indicate when the tape is empty|
+|8.|Rotate the tape|
+|9.|Pull the tape forward|
+|10.|Dispense roll guide|
+|11.|Movement of cutters|
+|12.|Support the roller|
+|13.|Refill the tape band|
+|14.|Casing|
+|15.|Store the tape|
