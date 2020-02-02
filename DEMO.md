@@ -7,3 +7,8 @@
 |3. Tape cutter|Steel blade | Aluminium cutter | scissors |  |
 |4. Tape holder|Stepper motor | Wooden stand |  |  |
 |5. Tape dispenser|wooden hands | stepper motor |  |  |
+
+#  2..6 CONCEPT SELECTION 2.6.1 WEIGHTAGE TO OBJECTIVE
+
+|SL NO.|OBJECTIVES|WEIGHTAGES|
+|----|----|-----|
