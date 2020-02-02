@@ -22,10 +22,10 @@
 
 |OBJECTIVES |CONCEPT 1 |CONCEPT 2 |CONCEPT 3|CONCEPT 4|
 |--------|-----|-----|-----|-----|
-|Semi-automatic |- |Datum |+ |++|
-|Safety |++ |Datum |- | +|
-|Portability |+ |Datum |+ |++|
-|User-friendly |+ |Datum |+ |++|
-|+score |29 |0 |22 |52|
-|-score |9 |0 |8 |0|
-|Total |20 |0 |14 |52|
+|Semi-automatic |- |+|Datum |++|
+|Portability |++ |++ |Datum  | +|
+|Safety |+ |- |Datum |++|
+|User-friendly |+ |- |Datum  |++|
+|+score |32 |25 |0 |51|
+|-score |-7 |-14 |0 |0|
+|Total |25 |11 |0 |51|
