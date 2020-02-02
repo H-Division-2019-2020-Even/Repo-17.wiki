@@ -18,3 +18,14 @@
 |4. |User-friendly |8
 
 # PUGH CHART
+
+
+|OBJECTIVES |CONCEPT 1 |CONCEPT 2 |CONCEPT 3|CONCEPT 4|
+|--------|-----|-----|-----|-----|
+|Semi-automatic |- |Datum |+ |++|
+|Safety |++ |Datum |- | +|
+|Portability |+ |Datum |+ |++|
+|User-friendly |+ |Datum |+ |++|
+|+score |29 |0 |22 |52|
+|-score |9 |0 |8 |0|
+|Total |20 |0 |14 |52|
