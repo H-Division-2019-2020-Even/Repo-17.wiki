@@ -3,3 +3,4 @@
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|----|-----|-----|-----|
 |1. Sensing tape|IR Sensor|Proximity Sensor | Push button(hold) |Switch button(tap) |
+|2. Motor|Stepper motor | Servo motor | DC motor | Servo motor |
