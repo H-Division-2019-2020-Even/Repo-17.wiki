@@ -5,3 +5,5 @@
 |1. Sensing tape|IR Sensor|Proximity Sensor | Push button(hold) |Switch button(tap) |
 |2. Motor|Stepper motor | Servo motor | DC motor | Servo motor |
 |3. Tape cutter|Steel blade | Aluminium cutter | scissors |  |
+|4. Tape holder|Stepper motor | Wooden stand |  |  |
+|5. Tape dispenser|wooden hands | stepper motor |  |  |
