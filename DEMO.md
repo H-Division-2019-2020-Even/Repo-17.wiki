@@ -4,3 +4,4 @@
 |----|----|-----|-----|-----|
 |1. Sensing tape|IR Sensor|Proximity Sensor | Push button(hold) |Switch button(tap) |
 |2. Motor|Stepper motor | Servo motor | DC motor | Servo motor |
+|3. Tape cutter|Steel blade | Aluminium cutter | scissors |  |
