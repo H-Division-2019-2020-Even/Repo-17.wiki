@@ -12,3 +12,7 @@
 
 |SL NO.|OBJECTIVES|WEIGHTAGES|
 |----|----|-----|
+|1. |Semi automatic |7
+|2. |Portability |9
+|3. |Safety |6
+|4. |User-friendly |8
