@@ -1,8 +1,6 @@
 # 1.Problem Defination
 
-**Need Statement**: Cutting the cellophane or band aid tape is the most cumbersome activity if needed to be done for many times.The gift wrapping or band aid wrapping becomes considerably easier if we have an automatic tape dispenser machine.
-## 1.1 Questions And Answers
-
+**Need Statement**: Design a semi automatic tape dispenser which should be of small size, portable,ac sourced,fiber bodied.The tape is to be cut by a stainless steel blade. It should fit 5 cm radius of tape width 2 cm, the budget estimated should be below 4000rs and should also detect and tell when the tape is going to end
 |Questions|Answer|Objective/Function/Constraint|
 |--------|-------|---------|
 |1. What is the size of the model needed?|Small|Objective|
