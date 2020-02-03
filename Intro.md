@@ -1,6 +1,6 @@
 # 1.Problem Defination
 
-**Need Statement**: Design a semi automatic tape dispenser which should be of small size, portable,ac sourced,fiber bodied.The tape is to be cut by a stainless steel blade. It should fit 5 cm radius of tape width 2 cm, the budget estimated should be below 4000rs and should also detect and tell when the tape is going to end.
+**Need Statement**: Design a semi automatic tape dispenser forgift wrapping which should be of small size, portable,ac sourced,fiber bodied.The tape is to be cut by a stainless steel blade. It should fit 5 cm radius of tape width 2 cm, the budget estimated should be below 4000rs and should also detect and tell when the tape is going to end.
 
 
 |Questions|Answer|Objective/Function/Constraint|
