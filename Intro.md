@@ -82,3 +82,7 @@ when the tape is going to end.
 |13.|Refill the tape band|
 |14.|Casing|
 |15.|Store the tape|
+
+## Function Tree
+
+![Function Tree](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Function%20Tree%20-%20Microsoft%20Word%2003-02-2020%2008_25_08%20(2).png?raw=true)
