@@ -1,13 +1,5 @@
 #  2.4 Establishing Means Morphological Chart 
 
-|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|----|----|-----|-----|-----|
-|1. Sensing tape|IR Sensor|Proximity Sensor | Push button(hold) |Switch button(tap) |
-|2. Motor|Stepper motor | Servo motor | DC motor | Servo motor |
-|3. Tape cutter|Steel blade | Aluminium cutter | scissors |  |
-|4. Tape holder|Stepper motor | Wooden stand |  |  |
-|5. Tape dispenser|wooden hands | stepper motor |  |  |
-
 #  2.6 CONCEPT SELECTION 
 2.6.1 WEIGHTAGE TO OBJECTIVE
 
