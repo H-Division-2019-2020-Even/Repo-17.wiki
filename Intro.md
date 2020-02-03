@@ -83,6 +83,10 @@ when the tape is going to end.
 |14.|Casing|
 |15.|Store the tape|
 
-## Function Tree
+## 2.2 Function Tree
 
 ![Function Tree](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Function%20Tree%20-%20Microsoft%20Word%2003-02-2020%2008_25_08%20(2).png?raw=true)
+
+ ## 2.4 Morphological Chart
+
+![Morph Chart](https://github.com/aishwaryaj595/Aishwarya/blob/master/Screenshot%20(3).png?raw=true)
