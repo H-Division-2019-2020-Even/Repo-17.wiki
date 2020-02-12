@@ -90,3 +90,6 @@ when the tape is going to end.
  ## 2.4 Morphological Chart
 
 ![Morph Chart](https://github.com/aishwaryaj595/Aishwarya/blob/master/Screenshot%20(3).png?raw=true)
+
+## 2.5 Design 
+!(https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/WhatsApp%20Image%202020-02-12%20at%203.33.57%20PM%20(1).jpeg )
