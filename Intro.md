@@ -60,7 +60,7 @@ Step 1: Prepare  a list of design functions
 |03|It is used in marketing|
 |04|It should detect and tell when the tape is going to end.|
 
-***Problem definition version 1.3***:- Design a semi-automatic tape dispenser machine ,which is able to accurate tape dispenser process,it should be portable and user friendly.Machine should dispense 5 cm tape everytime. Size of the tape to be  used is 5 cm radius.Thickness of the tape should be 2 cm.Machine should be modled within Rs.1500 .Machine should dispense the tape according to users requirement.It should pull the tape forward.It is used in marketing .It should detect and tell 
+***Problem definition version 1.3***:- Design a semi-automatic tape dispenser machine, which is able to accurate tape dispenser process, it should be portable and user friendly. The machine should dispense 5 cm tape every time. The size of the tape to be used is a 5 cm radius.The thickness of the tape should be 2 cm. The machine should be modeled within Rs.1500.The machine should dispense the tape according to users requirements.It should pull the tape forward.It is used in marketing. It should detect and tell 
 when the tape is going to end.
 
 # 2.Conceptual Design and Product Architecture
@@ -92,3 +92,7 @@ when the tape is going to end.
 
 ## 2.5 Design 
 ![Concept 3](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/WhatsApp%20Image%202020-02-12%20at%203.33.57%20PM%20(1).jpeg?raw=true)
+
+## 2.6 Flowchart
+
+![FCH](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/flowchart.png?raw=true)
