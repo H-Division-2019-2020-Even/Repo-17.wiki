@@ -14,3 +14,8 @@
 ![CUTMECHFW](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/flowchart%20for%20cutting%20mecahnism.png?raw=true)
 # 3. Bill of Materials
 ![BMO](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/bmo.png?raw=true)
+# 4. 3-D Model
+![PROJ2](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(4).png?raw=true)
+## Subsystems
+### 4.1 Roller Mechanism
+![ROL](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(11).png?raw=true)
