@@ -19,3 +19,7 @@
 ## Subsystems
 ### 4.1 Roller Mechanism
 ![ROL](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(11).png?raw=true)
+### 4.2 Cutter Mechanism
+![CUT](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(12).png?raw=true)
+### 4.3 Casing
+![CASe](https://github.com/H-Division-2019-2020-Even/Repo-17/blob/master/Screenshot%20(9).png?raw=true)
