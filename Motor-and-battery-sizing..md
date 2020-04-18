@@ -1,4 +1,4 @@
-# MOTOR AND BATTERY SIZIZNG
+## MOTOR AND BATTERY SIZIZNG
 
 ## MOTOR SIZING:
     DC motor for rolling the tape:
