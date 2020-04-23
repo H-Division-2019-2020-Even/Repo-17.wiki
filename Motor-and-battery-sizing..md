@@ -1,6 +1,6 @@
 ## MOTOR AND BATTERY SIZIZNG
 
-## MOTOR SIZING:
+## MOTOR SIZING:
     DC motor for rolling the tape:
     Mass of tape:300 grams= 0.3kg
     Diameter of roller= 6cm
